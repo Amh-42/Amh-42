@@ -56,9 +56,6 @@ You can click the Preview link to take a look at your changes.
     ➡️ How to connect with me?
   </li>
     <li>
-      🗨️ +251942601154
-  </li>
-    <li>
       ✉️ anwar@inlinkai.com
   </li>
   </ul>

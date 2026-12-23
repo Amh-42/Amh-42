@@ -25,21 +25,36 @@
 I design the system, then let AI leverage run it. Day to day that means payment infrastructure,
 human-state AI research, and a few products of my own.
 
-## What I work on
+## Where I work
 
 - 💳 **[Chapa](https://chapa.co)**: backend engineer (Go). I built Chapa's agentic-commerce stack
   (`ras`, `chapa-acp`, `chapamcp`, `storefront-mcp`) and work on money paths, the export service
   and webhooks.
 - 🫀 **[Synheart](https://synheart.ai)**: AI researcher and system designer. I lead the Pulse
   Focus pilot study in Ethiopia and build stress and focus models from heart-rate and other body
-  signals. Our stress model scored an AUC of 0.925 on the public WESAD dataset.
-- 🍽️ **[Ageligil](https://ageligil.et)**: a restaurant and shop platform for Ethiopia (ordering,
-  kitchen, POS, payments and delivery), now being rebuilt as Go microservices with a FastAPI
-  insights service.
-- 📰 **[Fact.et](https://fact.et)** and **Forbes.et**: two Ethiopian business publications
-  (Next.js and Sanity).
-- 🎬 **[Anipreneur](https://anipreneur.com)**: an anime-style YouTube channel I run on my own,
-  with an AI-assisted production pipeline.
+  signals for apps like [Life by Synheart](https://synheart.life). Our stress model scored an AUC
+  of 0.925 on the public WESAD dataset.
+
+## Things I've built
+
+| | What it is |
+|---|---|
+| 🍽️ **[Ageligil](https://ageligil.com)** | Online ordering, kitchen, POS, payments and delivery for Ethiopian restaurants and shops, with [Android apps](https://ageligil.com/download). Being rebuilt as Go microservices with a FastAPI insights service. |
+| 📍 **[spots.et](https://spots.et)** | Where to go in Addis, from people who just went: a community map of places. |
+| 💬 **[point.et](https://point.et)** | The "change my mind" table, made for Addis. Put a point on the table, people take a side and argue it with reasons. |
+| 📰 **[Forbes.et](https://www.forbes.et)** and **[Fact.et](https://www.fact.et)** | Two Ethiopian publications on business, entrepreneurs and innovation (Next.js and Sanity). |
+| 🤖 **[inlinkai](https://inlinkai.com)** | My AI services company: multiplayer AI support for B2B SaaS. |
+| 📞 **[Second Call](https://getsecondcall.com)** | Turns dead roofing leads back into booked jobs, paid on commission. |
+| 🎬 **[Anipreneur](https://anipreneur.com)** | An anime-style YouTube channel I run on my own, with an AI-assisted production pipeline. |
+| 🌐 **[aiwar.dev](https://aiwar.dev)** | My personal site, plus [@aiwar_dev](https://t.me/aiwar_dev) on Telegram. |
+
+## Open source
+
+- **[folio-skill](https://github.com/Amh-42/folio-skill)**: an agent skill that turns Markdown into minimal, branded, print-ready PDFs.
+- **[strike-skill](https://github.com/Amh-42/strike-skill)**: an agent skill that finds fresh Upwork jobs you can win and writes a short Loom script for each.
+- **[linear-insights](https://github.com/Amh-42/linear-insights)**: 25+ ready-to-run Linear reports for PMs, GMs and CTOs, each a single shell command.
+- **[wtm-ethiopia-skills](https://github.com/Amh-42/wtm-ethiopia-skills)**: Claude skills that turn agent-written code into lessons, for the Women Techmakers Ethiopia Talent Roadmap.
+- **[ageligil-foods](https://github.com/Amh-42/ageligil-foods)**: 1,025 dishes served in Ethiopia, with photos.
 
 ## Tools I use most
 
